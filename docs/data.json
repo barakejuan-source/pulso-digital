@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:43:54.888Z",
+  "updatedAt": "2026-11-28T23:30:01.752Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 7,
+      "trendsScore": 9,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -47,6 +47,46 @@
   ],
   "articles": [
     {
+      "title": "Andrea Petro estalló contra Abelardo de la Espriella por retirar el cuadro de su papá en la Casa de Nariño: “Eso ni Uribe”",
+      "link": "https://www.infobae.com/colombia/2026/11/28/andrea-petro-estallo-contra-abelardo-de-la-espriella-por-retirar-el-cuadro-de-su-papa-en-la-casa-de-narino-eso-ni-uribe/",
+      "source": "Infobae",
+      "pubDate": "Sat, 28 Nov 2026 22:57:44 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anunció que presentará al Congreso la ‘Ley Arias Cabrales’ para militares y policías procesados o condenados",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-presentara-al-congreso-la-ley-arias-cabrales-para-militares-y-policias-procesados-o-condenados-3605244",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-28T17:43:49-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella denunció irregularidades en la entrega de ayudas a víctimas del conflicto con recursos incautados en la Dian",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-denuncio-irregularidades-en-la-entrega-de-ayudas-a-victimas-del-conflicto-con-recursos-incautados-en-la-dian-3605220",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-28T16:18:56-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Consejo de Estado frena la cruzada estigmatizante de De la Espriella",
+      "link": "https://www.lasillavacia.com/opinion/consejo-de-estado-frena-la-cruzada-estigmatizante-de-de-la-espriella/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sat, 28 Nov 2026 17:18:19 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella vuelve a tomar partido en elecciones internacionales: ahora respalda a Santiago Abascal, líder de Vox, en España",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-vuelve-a-tomar-partido-en-elecciones-internacionales-ahora-respalda-a-santiago-abascal-lider-de-vox-en-espana-3605177",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-28T12:11:30-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
       "title": "Mincomercio participa en política en el Congreso de Infraestructura",
       "link": "https://www.lasillavacia.com/en-vivo/mincomercio-participa-en-politica-en-el-congreso-de-infraestructura/",
       "source": "La Silla Vacía",
@@ -59,14 +99,6 @@
       "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-la-expulsion-de-14-extranjeros-de-santander-estas-son-las-conductas-que-motivaron-la-medida-3605162",
       "source": "El Tiempo",
       "pubDate": "2026-11-28T11:05:09-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "¿Sobrevivirá el periodismo a los cambios y la intimidación?",
-      "link": "https://www.lasillavacia.com/opinion/sobrevivira-el-periodismo-a-los-cambios-y-la-intimidacion/",
-      "source": "La Silla Vacía",
-      "pubDate": "Sat, 28 Nov 2026 15:18:07 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -101,14 +133,6 @@
       "pubDate": "2026-11-27T12:32:34-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
-    },
-    {
-      "title": "María Fernanda Cabal responde a De La Espriella por foto de José Félix Lafaurie con Iván Cepeda: 'Jamás vamos a estar aliados con ningún comunista'",
-      "link": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-responde-a-de-la-espriella-por-foto-de-jose-felix-lafaurie-con-ivan-cepeda-jamas-vamos-a-estar-aliados-con-ningun-comunista-3604884",
-      "source": "El Tiempo",
-      "pubDate": "2026-11-27T12:00:56-05:00",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
     }
   ]
 }
