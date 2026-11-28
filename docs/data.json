@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:59:17.456Z",
+  "updatedAt": "2026-11-28T16:43:54.888Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -47,20 +47,28 @@
   ],
   "articles": [
     {
-      "title": "Lafaurie rechaza que invitación a Iván Cepeda implique alianza política con Fedegán",
-      "link": "https://www.infobae.com/colombia/2026/11/28/lafaurie-rechaza-que-invitacion-a-ivan-cepeda-implique-alianza-politica-con-fedegan/",
-      "source": "Infobae",
-      "pubDate": "Sat, 28 Nov 2026 04:59:00 +0000",
+      "title": "Mincomercio participa en política en el Congreso de Infraestructura",
+      "link": "https://www.lasillavacia.com/en-vivo/mincomercio-participa-en-politica-en-el-congreso-de-infraestructura/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sat, 28 Nov 2026 16:39:39 +0000",
       "candidateId": "ivan_cepeda",
       "candidateColor": "#E63946"
     },
     {
-      "title": "La historia de la foto entre José Félix Lafaurie e Iván Cepeda que desató la ruptura entre el Gobierno De La Espriella y el líder de Fedegán",
-      "link": "https://www.eltiempo.com/politica/gobierno/la-historia-de-la-foto-entre-jose-felix-lafaurie-e-ivan-cepeda-que-desato-la-ruptura-entre-el-gobierno-de-la-espriella-y-el-lider-de-fedegan-3604839",
+      "title": "Presidente Abelardo De La Espriella anuncia la expulsión de 14 extranjeros de Santander: estas son las conductas que motivaron la medida",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-la-expulsion-de-14-extranjeros-de-santander-estas-son-las-conductas-que-motivaron-la-medida-3605162",
       "source": "El Tiempo",
-      "pubDate": "2026-11-27T20:40:04-05:00",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
+      "pubDate": "2026-11-28T11:05:09-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "¿Sobrevivirá el periodismo a los cambios y la intimidación?",
+      "link": "https://www.lasillavacia.com/opinion/sobrevivira-el-periodismo-a-los-cambios-y-la-intimidacion/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sat, 28 Nov 2026 15:18:07 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
       "title": "Fedegán se pronunció sobre polémica entre José Félix Lafaurie y presidente Abelardo De La Espriella por presencia de Iván Cepeda en Congreso Ganadero",
