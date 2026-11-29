@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:25:21.655Z",
+  "updatedAt": "2026-11-29T16:50:15.662Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 9,
+      "trendsScore": 11,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 36,
+      "finalScore": 37,
       "momentum": {
-        "value": 0,
+        "value": 2.8,
         "direction": "flat"
       },
-      "probability": 44.4
+      "probability": 45.1
     },
     {
       "id": "abelardo_espriella",
@@ -42,23 +42,23 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 55.6
+      "probability": 54.9
     }
   ],
   "articles": [
     {
-      "title": "Por qué ganar las elecciones en España no garantiza gobernar: las claves de un sistema sin segunda vuelta",
-      "link": "https://www.infobae.com/espana/2026/11/29/por-que-ganar-las-elecciones-en-espana-no-garantiza-gobernar-las-claves-de-un-sistema-sin-segunda-vuelta/",
+      "title": "El presidente Abelardo de la Espriella apuesta por la infraestructura para llevar el crecimiento de Colombia al 6%: así es el plan nacional",
+      "link": "https://www.infobae.com/colombia/2026/11/29/el-presidente-abelardo-de-la-espriella-apuesta-por-la-infraestructura-para-llevar-el-crecimiento-de-colombia-al-6-asi-es-el-plan-nacional/",
       "source": "Infobae",
-      "pubDate": "Sun, 29 Nov 2026 06:00:00 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
+      "pubDate": "Sun, 29 Nov 2026 16:35:58 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De la Espriella explica más detalles de su propuesta de Salario Solidario: invita a empresarios y cajas de compensación",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-explica-mas-detalles-de-su-propuesta-de-salario-solidario-invita-a-empresarios-y-cajas-de-compensacion-3605273",
-      "source": "El Tiempo",
-      "pubDate": "2026-11-28T21:37:21-05:00",
+      "title": "Gobierno anunció golpe financiero contra el Tren de Aragua por $7.000 millones",
+      "link": "https://www.infobae.com/colombia/2026/11/29/gobierno-anuncio-golpe-financiero-contra-el-tren-de-aragua-por-7000-millones/",
+      "source": "Infobae",
+      "pubDate": "Sun, 29 Nov 2026 16:04:37 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -66,7 +66,15 @@
       "title": "Presidente Abelardo De La Espriella anunció que presentará al Congreso la ‘Ley Arias Cabrales’ para militares y policías procesados o condenados",
       "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-presentara-al-congreso-la-ley-arias-cabrales-para-militares-y-policias-procesados-o-condenados-3605244",
       "source": "El Tiempo",
-      "pubDate": "2026-11-28T17:43:49-05:00",
+      "pubDate": "2026-11-29T07:15:22-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De la Espriella explica más detalles de su propuesta de Salario Solidario: invita a empresarios y cajas de compensación",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-explica-mas-detalles-de-su-propuesta-de-salario-solidario-invita-a-empresarios-y-cajas-de-compensacion-3605273",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-29T07:11:44-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -77,14 +85,6 @@
       "pubDate": "2026-11-28T16:18:56-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
-    },
-    {
-      "title": "“Leí con extrañeza el mensaje”: Lafaurie tras reclamo de De la Espriella",
-      "link": "https://www.lasillavacia.com/en-vivo/lei-con-extraneza-el-mensaje-lafaurie-tras-reclamo-de-de-la-espriella/",
-      "source": "La Silla Vacía",
-      "pubDate": "Sat, 28 Nov 2026 18:14:20 +0000",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
     },
     {
       "title": "Presidente Abelardo De La Espriella vuelve a tomar partido en elecciones internacionales: ahora respalda a Santiago Abascal, líder de Vox, en España",
