@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:50:15.662Z",
+  "updatedAt": "2026-11-29T23:53:42.981Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -18,7 +18,7 @@
       "youtubeViews": 986388,
       "finalScore": 37,
       "momentum": {
-        "value": 2.8,
+        "value": 0,
         "direction": "flat"
       },
       "probability": 45.1
@@ -47,50 +47,18 @@
   ],
   "articles": [
     {
-      "title": "El presidente Abelardo de la Espriella apuesta por la infraestructura para llevar el crecimiento de Colombia al 6%: así es el plan nacional",
-      "link": "https://www.infobae.com/colombia/2026/11/29/el-presidente-abelardo-de-la-espriella-apuesta-por-la-infraestructura-para-llevar-el-crecimiento-de-colombia-al-6-asi-es-el-plan-nacional/",
-      "source": "Infobae",
-      "pubDate": "Sun, 29 Nov 2026 16:35:58 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Gobierno anunció golpe financiero contra el Tren de Aragua por $7.000 millones",
-      "link": "https://www.infobae.com/colombia/2026/11/29/gobierno-anuncio-golpe-financiero-contra-el-tren-de-aragua-por-7000-millones/",
-      "source": "Infobae",
-      "pubDate": "Sun, 29 Nov 2026 16:04:37 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anunció que presentará al Congreso la ‘Ley Arias Cabrales’ para militares y policías procesados o condenados",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-presentara-al-congreso-la-ley-arias-cabrales-para-militares-y-policias-procesados-o-condenados-3605244",
+      "title": "Presidente Abelardo De La Espriella cuestionó incumplimientos en la entrega de bienes de las Farc para reparar a las víctimas",
+      "link": "https://www.eltiempo.com/politica/proceso-de-paz/presidente-abelardo-de-la-espriella-cuestiono-incumplimientos-en-la-entrega-de-bienes-de-las-farc-para-reparar-a-las-victimas-3605340",
       "source": "El Tiempo",
-      "pubDate": "2026-11-29T07:15:22-05:00",
+      "pubDate": "2026-11-29T11:51:42-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De la Espriella explica más detalles de su propuesta de Salario Solidario: invita a empresarios y cajas de compensación",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-explica-mas-detalles-de-su-propuesta-de-salario-solidario-invita-a-empresarios-y-cajas-de-compensacion-3605273",
+      "title": "Presidente Abelardo De La Espriella anunció plan contra las finanzas del Tren de Aragua; 34 bienes bajo extinción de dominio: 'Vamos por sus fortunas'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-plan-contra-las-finanzas-del-tren-de-aragua-34-bienes-bajo-extincion-de-dominio-vamos-por-sus-fortunas-3605342",
       "source": "El Tiempo",
-      "pubDate": "2026-11-29T07:11:44-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella denunció irregularidades en la entrega de ayudas a víctimas del conflicto con recursos incautados en la Dian",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-denuncio-irregularidades-en-la-entrega-de-ayudas-a-victimas-del-conflicto-con-recursos-incautados-en-la-dian-3605220",
-      "source": "El Tiempo",
-      "pubDate": "2026-11-28T16:18:56-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella vuelve a tomar partido en elecciones internacionales: ahora respalda a Santiago Abascal, líder de Vox, en España",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-vuelve-a-tomar-partido-en-elecciones-internacionales-ahora-respalda-a-santiago-abascal-lider-de-vox-en-espana-3605177",
-      "source": "El Tiempo",
-      "pubDate": "2026-11-28T12:11:30-05:00",
+      "pubDate": "2026-11-29T11:46:43-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
