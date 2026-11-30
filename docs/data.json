@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T07:05:45.160Z",
-  "trendsFresh": false,
+  "updatedAt": "2026-11-30T20:58:42.564Z",
+  "trendsFresh": true,
   "candidates": [
     {
       "id": "ivan_cepeda",
@@ -47,18 +47,58 @@
   ],
   "articles": [
     {
-      "title": "Presidente Abelardo De La Espriella cuestionó incumplimientos en la entrega de bienes de las Farc para reparar a las víctimas",
-      "link": "https://www.eltiempo.com/politica/proceso-de-paz/presidente-abelardo-de-la-espriella-cuestiono-incumplimientos-en-la-entrega-de-bienes-de-las-farc-para-reparar-a-las-victimas-3605340",
-      "source": "El Tiempo",
-      "pubDate": "2026-11-29T11:51:42-05:00",
+      "title": "Abelardo de la Espriella ordenó identificar a quienes agredieron a guardacostas en Tierra Bomba, Cartagena: los atacaron con piedras y palos, todo quedó en video",
+      "link": "https://www.infobae.com/colombia/2026/11/30/abelardo-de-la-espriella-ordeno-identificar-a-quienes-agredieron-a-guardacostas-en-tierra-bomba-cartagena-los-atacaron-con-piedras-y-palos-todo-quedo-en-video/",
+      "source": "Infobae",
+      "pubDate": "Mon, 30 Nov 2026 20:07:40 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anunció plan contra las finanzas del Tren de Aragua; 34 bienes bajo extinción de dominio: 'Vamos por sus fortunas'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-plan-contra-las-finanzas-del-tren-de-aragua-34-bienes-bajo-extincion-de-dominio-vamos-por-sus-fortunas-3605342",
+      "title": "Informe desde París: los argumentos de los jueces para condenar a Sarkozy en Francia",
+      "link": "https://www.france24.com/es/video/20261130-informe-desde-par%C3%ADs-los-argumentos-de-los-jueces-para-condenar-a-sarcozy-en-francia",
+      "source": "France 24",
+      "pubDate": "Mon, 30 Nov 2026 15:55:42 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella se reunirá con congresistas en Barranquilla para hablar de la reforma tributaria",
+      "link": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-se-reunira-con-congresistas-en-barranquilla-para-hablar-de-la-reforma-tributaria-3605528",
       "source": "El Tiempo",
-      "pubDate": "2026-11-29T11:46:43-05:00",
+      "pubDate": "2026-11-30T10:14:38-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Informe desde París: Sarkozy es declarado culpable por la trama de financiación libia de su campaña",
+      "link": "https://www.france24.com/es/video/20261130-informe-desde-par%C3%ADs-sarkozy-es-declarado-culpable-por-la-trama-de-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
+      "source": "France 24",
+      "pubDate": "Mon, 30 Nov 2026 14:45:23 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella expedirá decreto para fijar líneas de base de San Andrés: qué busca y los escenarios frente a Nicaragua",
+      "link": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-expedira-decreto-para-fijar-lineas-de-base-de-san-andres-que-busca-y-los-escenarios-frente-a-nicaragua-3605476",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-30T08:26:08-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Sarkozy deberá cumplir cinco años de prisión por la financiación libia de su campaña, pero no irá preso de inmediato",
+      "link": "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
+      "source": "France 24",
+      "pubDate": "Mon, 30 Nov 2026 13:23:01 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella cuestionó incumplimientos en la entrega de bienes de las Farc para reparar a las víctimas",
+      "link": "https://www.eltiempo.com/politica/proceso-de-paz/presidente-abelardo-de-la-espriella-cuestiono-incumplimientos-en-la-entrega-de-bienes-de-las-farc-para-reparar-a-las-victimas-3605340",
+      "source": "El Tiempo",
+      "pubDate": "2026-11-29T11:51:42-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
