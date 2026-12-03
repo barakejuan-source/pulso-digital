@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T10:26:19.770Z",
-  "trendsFresh": true,
+  "updatedAt": "2026-12-03T14:46:13.376Z",
+  "trendsFresh": false,
   "candidates": [
     {
       "id": "ivan_cepeda",
@@ -45,5 +45,54 @@
       "probability": 55.6
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "title": "Alias ‘Camilo’ y ‘Jhon’, presuntos responsables del secuestro en el Éxito de Cartagena, fueron trasladados a la cárcel de Cómbita, Boyacá, confirmó Abelardo de la Espriella  ",
+      "link": "https://www.infobae.com/colombia/2026/12/03/alias-camilo-y-jhon-dos-presuntos-responsables-del-secuestro-en-el-exito-de-cartagena-fueron-trasladados-a-la-carcel-de-combita-boyaca-confirmo-el-presidente-abelardo-de-la-espriella/",
+      "source": "Infobae",
+      "pubDate": "Thu, 03 Dec 2026 14:44:11 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "María Fernanda Cabal contó la ‘verdad’ de su pelea con Miguel Polo Polo por culpa de Abelardo de la Espriella: “Saca lo peor del ser humano” ",
+      "link": "https://www.infobae.com/colombia/2026/12/03/maria-fernanda-cabal-conto-la-verdad-de-su-pelea-con-miguel-polo-polo-por-culpa-de-abelardo-de-la-espriella-saca-lo-peor-del-ser-humano/",
+      "source": "Infobae",
+      "pubDate": "Thu, 03 Dec 2026 14:42:52 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Críticas a la ley de rescate económico de Abelardo de la Espriella: estos serían los principales afectados",
+      "link": "https://www.infobae.com/colombia/2026/12/03/criticas-a-la-ley-de-rescate-economico-de-abelardo-de-la-espriella-estos-serian-los-principales-afectados/",
+      "source": "Infobae",
+      "pubDate": "Thu, 03 Dec 2026 14:42:35 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Aprobación del presidente Abelardo de la Espriella está cerca al 50%, según la encuesta de AtlasIntel; sin embargo, la mayoría piensa que la situación económica del país es mala",
+      "link": "https://www.infobae.com/colombia/2026/12/03/aprobacion-del-presidente-abelardo-de-la-espriella-esta-cerca-al-50-segun-la-encuesta-de-atlasintel-sin-embargo-la-mayoria-piensa-que-la-situacion-economica-del-pais-es-mala/",
+      "source": "Infobae",
+      "pubDate": "Thu, 03 Dec 2026 14:36:43 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Abelardo de la Espriella defendió el avance de la Ley de Rescate Económico en el Congreso: “Estoy decidido a corregir el desorden fiscal”",
+      "link": "https://www.infobae.com/colombia/2026/12/03/abelardo-de-la-espriella-defendio-el-avance-de-la-ley-de-rescate-economico-en-el-congreso-estoy-decidido-a-corregir-el-desorden-fiscal/",
+      "source": "Infobae",
+      "pubDate": "Thu, 03 Dec 2026 14:24:41 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Informe desde Washington: el Senado de EE. UU. aprueba nuevo proyecto de ley del caso Epstein",
+      "link": "https://www.france24.com/es/video/20261203-informe-desde-washington-el-senado-de-ee-uu-aprueba-nuevo-proyecto-de-ley-del-caso-epstein",
+      "source": "France 24",
+      "pubDate": "Thu, 03 Dec 2026 01:38:38 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    }
+  ]
 }
