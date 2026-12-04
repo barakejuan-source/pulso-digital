@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T08:55:31.627Z",
-  "trendsFresh": false,
+  "updatedAt": "2026-12-04T18:51:21.120Z",
+  "trendsFresh": true,
   "candidates": [
     {
       "id": "ivan_cepeda",
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 9,
+      "trendsScore": 13,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 36,
+      "finalScore": 38,
       "momentum": {
-        "value": 0,
+        "value": 5.6,
         "direction": "flat"
       },
-      "probability": 44.4
+      "probability": 45.8
     },
     {
       "id": "abelardo_espriella",
@@ -42,41 +42,49 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 55.6
+      "probability": 54.2
     }
   ],
   "articles": [
     {
-      "title": "Así fue el emotivo reencuentro de Edmundo González Urrutia con su hija tras dos años de exilio en España",
-      "link": "https://www.infobae.com/venezuela/2026/12/04/asi-fue-el-emotivo-reencuentro-de-edmundo-gonzalez-urrutia-con-su-hija-tras-dos-anos-de-exilio-en-espana/",
+      "title": "Abelardo de la Espriella declaró insubsistente a Leonardo Andrade, subgerente administrativo de ENTerritorio, por pedir comisiones para el pago de facturas: “Tenemos agentes encubiertos”",
+      "link": "https://www.infobae.com/colombia/2026/12/04/abelardo-de-la-espriella-declaro-insubsistente-a-leonardo-andrade-subgerente-administrativo-de-enterritorio-por-pedir-comisiones-para-el-pago-de-facturas-tenemos-agentes-encubiertos/",
       "source": "Infobae",
-      "pubDate": "Fri, 04 Dec 2026 06:39:13 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
-      "title": "El líder opositor Edmundo González Urrutia está de vuelta en Venezuela, tras dos años en España",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
-      "source": "France 24",
-      "pubDate": "Fri, 04 Dec 2026 02:34:20 GMT",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
-      "title": "¿Quién es Xavier Jordán, el señalado como autor intelectual del asesinato de Fernando Villavicencio?",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-qui%C3%A9n-es-xavier-jord%C3%A1n-el-se%C3%B1alado-como-autor-intelectual-del-asesinato-de-fernando-villavicencio",
-      "source": "France 24",
-      "pubDate": "Fri, 04 Dec 2026 01:12:09 GMT",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
-      "title": "Operación Éxito: trasladan a capturados a La Cómbita",
-      "link": "https://www.lasillavacia.com/en-vivo/toma-de-rehenes-en-el-exito-trasladan-a-capturados-a-la-combita/",
-      "source": "La Silla Vacía",
-      "pubDate": "Thu, 03 Dec 2026 23:51:56 +0000",
+      "pubDate": "Fri, 04 Dec 2026 18:40:52 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Promover un juicio de indignidad contra Gustavo Petro le pidió al Congreso el ministro de Defensa de Abelardo de la Espriella: “Debe responder ante la justicia y el control político” ",
+      "link": "https://www.infobae.com/colombia/2026/12/04/promover-un-juicio-de-indignidad-contra-gustavo-petro-le-pidio-al-congreso-el-ministro-de-defensa-de-abelardo-de-la-espriella-debe-responder-ante-la-justicia-y-el-control-politico/",
+      "source": "Infobae",
+      "pubDate": "Fri, 04 Dec 2026 18:33:05 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella declara insubsistente a Leonardo Andrade, subgerente de ENTerritorio, por presunta solicitud de una comisión",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-declara-insubsistente-a-leonardo-andrade-subgerente-de-enterritorio-por-presunta-solicitud-de-una-comision-3607037",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-04T13:19:30-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Gabinete cierra filas con el presidente y pide juicio a Petro por indigno",
+      "link": "https://www.lasillavacia.com/en-vivo/gabinete-cierra-filas-con-el-presidente-y-pide-juicio-a-petro-por-indigno/",
+      "source": "La Silla Vacía",
+      "pubDate": "Fri, 04 Dec 2026 17:00:43 +0000",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "'Mire primero hacia su propia orilla': Restrepo responde a solicitud de 'juicio de indignidad' de Iván Cepeda contra Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/politica/gobierno/mire-primero-hacia-su-propia-orilla-restrepo-responde-a-solicitud-de-juicio-de-indignidad-de-ivan-cepeda-contra-abelardo-de-la-espriella-3606966",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-04T11:18:06-05:00",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
     },
     {
       "title": "Carlos Alonso Lucio: el perfil del nuevo presidente de Asocajas que pasó del M-19 al círculo más cercano de Abelardo De La Espriella",
