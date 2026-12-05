@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:21:08.336Z",
+  "updatedAt": "2026-12-05T13:05:06.041Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 10,
+      "trendsScore": 11,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -18,7 +18,7 @@
       "youtubeViews": 986388,
       "finalScore": 37,
       "momentum": {
-        "value": -2.6,
+        "value": 0,
         "direction": "flat"
       },
       "probability": 45.1
@@ -47,12 +47,20 @@
   ],
   "articles": [
     {
-      "title": "Segunda vuelta regional en Moquegua: perfil y hoja de vida de los candidatos Abraham Cárdenas y Juan Herrera",
-      "link": "https://www.infobae.com/peru/2026/12/05/segunda-vuelta-regional-en-moquegua-perfil-y-hoja-de-vida-de-los-candidatos-abraham-cardenas-y-juan-herrera/",
-      "source": "Infobae",
-      "pubDate": "Sat, 05 Dec 2026 02:13:32 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
+      "title": "460 Kilos de democracia",
+      "link": "https://www.lasillavacia.com/opinion/460-kilos-de-democracia/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sat, 05 Dec 2026 12:07:28 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella declara insubsistente a Leonardo Andrade, subgerente de ENTerritorio, por presunta solicitud de una comisión",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-declara-insubsistente-a-leonardo-andrade-subgerente-de-enterritorio-por-presunta-solicitud-de-una-comision-3607037",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-04T22:28:05-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
       "title": "¿Qué acciones han permitido verificar las denuncias de acoso del Gobierno de Colombia a la prensa?",
@@ -63,44 +71,12 @@
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Abelardo de la Espriella lanzó advertencia a todos sus funcionarios tras ordenar la salida del subgerente de ENTerritorio: “No habrá contemplaciones”",
-      "link": "https://www.infobae.com/colombia/2026/12/05/abelardo-de-la-espriella-lanzo-advertencia-a-todos-sus-funcionarios-tras-ordenar-la-salida-del-subgerente-de-enterritorio-no-habra-contemplaciones/",
-      "source": "Infobae",
-      "pubDate": "Sat, 05 Dec 2026 00:31:22 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Segunda vuelta regional en Junín: trayectorias y propuestas de Fernando Orihuela y Arnoldo Mallma",
-      "link": "https://www.infobae.com/peru/2026/12/05/segunda-vuelta-regional-en-junin-trayectorias-y-propuestas-de-fernando-orihuela-y-arnoldo-mallma/",
-      "source": "Infobae",
-      "pubDate": "Sat, 05 Dec 2026 00:30:02 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
       "title": "Nuevos embajadores, posesiones y cargos pendientes: así avanzan los nombramientos diplomáticos de Abelardo De La Espriella",
       "link": "https://www.eltiempo.com/politica/gobierno/nuevos-embajadores-posesiones-y-cargos-pendientes-asi-avanza-la-renovacion-diplomatica-de-de-la-espriella-3607042",
       "source": "El Tiempo",
       "pubDate": "2026-12-04T14:59:47-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella declara insubsistente a Leonardo Andrade, subgerente de ENTerritorio, por presunta solicitud de una comisión",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-declara-insubsistente-a-leonardo-andrade-subgerente-de-enterritorio-por-presunta-solicitud-de-una-comision-3607037",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-04T13:19:30-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "'Mire primero hacia su propia orilla': Restrepo responde a solicitud de 'juicio de indignidad' de Iván Cepeda contra Abelardo De La Espriella",
-      "link": "https://www.eltiempo.com/politica/gobierno/mire-primero-hacia-su-propia-orilla-restrepo-responde-a-solicitud-de-juicio-de-indignidad-de-ivan-cepeda-contra-abelardo-de-la-espriella-3606966",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-04T11:18:06-05:00",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
     }
   ]
 }
