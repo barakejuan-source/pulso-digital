@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:05:06.041Z",
+  "updatedAt": "2026-12-05T21:49:29.052Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 11,
+      "trendsScore": 10,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -46,30 +46,6 @@
     }
   ],
   "articles": [
-    {
-      "title": "460 Kilos de democracia",
-      "link": "https://www.lasillavacia.com/opinion/460-kilos-de-democracia/",
-      "source": "La Silla Vacía",
-      "pubDate": "Sat, 05 Dec 2026 12:07:28 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella declara insubsistente a Leonardo Andrade, subgerente de ENTerritorio, por presunta solicitud de una comisión",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-declara-insubsistente-a-leonardo-andrade-subgerente-de-enterritorio-por-presunta-solicitud-de-una-comision-3607037",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-04T22:28:05-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "¿Qué acciones han permitido verificar las denuncias de acoso del Gobierno de Colombia a la prensa?",
-      "link": "https://www.france24.com/es/video/20261205-qu%C3%A9-acciones-han-permitido-verificar-las-denuncias-de-acoso-del-gobierno-de-colombia-a-la-prensa",
-      "source": "France 24",
-      "pubDate": "Sat, 05 Dec 2026 01:52:05 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
     {
       "title": "Nuevos embajadores, posesiones y cargos pendientes: así avanzan los nombramientos diplomáticos de Abelardo De La Espriella",
       "link": "https://www.eltiempo.com/politica/gobierno/nuevos-embajadores-posesiones-y-cargos-pendientes-asi-avanza-la-renovacion-diplomatica-de-de-la-espriella-3607042",
