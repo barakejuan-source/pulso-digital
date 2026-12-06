@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:01:44.404Z",
+  "updatedAt": "2026-12-06T21:41:41.604Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 11,
+      "trendsScore": 17,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 37,
+      "finalScore": 40,
       "momentum": {
-        "value": 0,
-        "direction": "flat"
+        "value": 8.1,
+        "direction": "up"
       },
-      "probability": 45.1
+      "probability": 47.1
     },
     {
       "id": "abelardo_espriella",
@@ -42,31 +42,55 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 54.9
+      "probability": 52.9
     }
   ],
   "articles": [
     {
-      "title": "Esposas, uniformes y redes sociales: el análisis detrás de la estrategia de seguridad de Abelardo de la Espriella         ",
-      "link": "https://www.infobae.com/colombia/2026/11/19/asi-ha-sido-el-gobierno-de-aberlardo-de-la-espriella-en-materia-del-trato-a-los-presos-y-capturados-analista-politico-aseguro-que-sus-metodos-llevan-a-la-orilla-de-la-espectacularizacion-las-operaciones/",
+      "title": "Resultados ONPE EN VIVO: conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
+      "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
       "source": "Infobae",
-      "pubDate": "Sun, 06 Dec 2026 12:43:15 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "¿A qué hora abren y cierran los locales de votación en la Segunda Vuelta de las Elecciones Regionales y Municipales 2026?",
-      "link": "https://www.infobae.com/peru/2026/12/06/a-que-hora-abren-y-cierran-los-locales-de-votacion-en-la-segunda-vuelta-de-las-elecciones-regionales-y-municipales-2026/",
-      "source": "Infobae",
-      "pubDate": "Sun, 06 Dec 2026 12:37:50 +0000",
+      "pubDate": "Sun, 06 Dec 2026 21:29:14 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
     },
     {
-      "title": "Elecciones regionales 2026 EN VIVO: inicia la apertura de mesas de la segunda vuelta electoral en las 15 regiones del Perú hoy domingo 6 de diciembre",
+      "title": "Elecciones regionales 2026 EN VIVO: 99,02% de mesas recibió material electoral de la segunda vuelta en 15 regiones del Perú hoy domingo 6 de diciembre",
       "link": "https://www.infobae.com/peru/2026/12/06/elecciones-regionales-2026-en-vivo-minuto-a-minuto-de-la-segunda-vuelta-electoral-en-las-15-regiones-del-peru-hoy-domingo-6-de-diciembre/",
       "source": "Infobae",
-      "pubDate": "Sun, 06 Dec 2026 12:35:28 +0000",
+      "pubDate": "Sun, 06 Dec 2026 21:23:53 +0000",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "🔴 En vivo: el discurso de Raphaël Glucksmann en su primer mitin de campaña presidencial en París",
+      "link": "https://www.france24.com/es/video/20261206-%F0%9F%94%B4-en-vivo-el-discurso-de-rapha%C3%ABl-glucksmann-en-su-primer-mitin-de-campa%C3%B1a-presidencial-en-par%C3%ADs",
+      "source": "France 24",
+      "pubDate": "Sun, 06 Dec 2026 18:20:47 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Dos soldados asesinados por el ELN en Casanare ",
+      "link": "https://www.lasillavacia.com/en-vivo/dos-soldados-asesinados-por-el-eln-en-casanare/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sun, 06 Dec 2026 17:40:00 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella se pronuncia sobre nuevas revelaciones de los ‘sexocontratos’: 'Deberán responder ante la justicia'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-se-pronuncia-sobre-nuevas-revelaciones-de-los-sexocontratos-deberan-responder-ante-la-justicia-3607407",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-06T11:04:10-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "En vivo: el discurso de Raphaël Glucksmann en su primer mitin de campaña presidencial en París",
+      "link": "https://www.france24.com/es/francia/20261206-presidenciales-de-2027-rapha%C3%ABl-glucksmann-busca-relanzar-su-candidatura-presidencial-con-su-primer-mitin-en-par%C3%ADs",
+      "source": "France 24",
+      "pubDate": "Sun, 06 Dec 2026 15:09:59 GMT",
       "candidateId": null,
       "candidateColor": "#64748b"
     },
@@ -74,7 +98,7 @@
       "title": "Presidente Abelardo De La Espriella se pronunció tras aparición de Juliana Guerrero en los premios 'Café y Política': 'Debe estar en una cárcel'",
       "link": "https://www.eltiempo.com/politica/congreso/presidente-abelardo-de-la-espriella-se-pronuncio-tras-aparicion-de-juliana-guerrero-en-los-premios-cafe-y-politica-debe-estar-en-una-carcel-3607355",
       "source": "El Tiempo",
-      "pubDate": "2026-12-05T23:04:14-05:00",
+      "pubDate": "2026-12-06T09:31:25-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
