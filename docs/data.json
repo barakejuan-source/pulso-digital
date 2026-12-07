@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:41:41.604Z",
+  "updatedAt": "2026-12-07T03:08:04.088Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 17,
+      "trendsScore": 19,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -18,8 +18,8 @@
       "youtubeViews": 986388,
       "finalScore": 40,
       "momentum": {
-        "value": 8.1,
-        "direction": "up"
+        "value": 0,
+        "direction": "flat"
       },
       "probability": 47.1
     },
@@ -50,17 +50,49 @@
       "title": "Resultados ONPE EN VIVO: conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
       "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
       "source": "Infobae",
-      "pubDate": "Sun, 06 Dec 2026 21:29:14 +0000",
+      "pubDate": "Mon, 07 Dec 2026 03:06:52 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
     },
     {
-      "title": "Elecciones regionales 2026 EN VIVO: 99,02% de mesas recibió material electoral de la segunda vuelta en 15 regiones del Perú hoy domingo 6 de diciembre",
-      "link": "https://www.infobae.com/peru/2026/12/06/elecciones-regionales-2026-en-vivo-minuto-a-minuto-de-la-segunda-vuelta-electoral-en-las-15-regiones-del-peru-hoy-domingo-6-de-diciembre/",
+      "title": "Resultado ONPE segunda vuelta regional en Arequipa: Alfredo Zegarra y Jenry Huisa disputan voto a voto presidencia regional 2027-2030",
+      "link": "https://www.infobae.com/peru/2026/12/07/resultado-onpe-segunda-vuelta-regional-en-arequipa-alfredo-zegarra-y-jenry-huisa-disputan-voto-a-voto-presidencia-regional-2027-2030/",
       "source": "Infobae",
-      "pubDate": "Sun, 06 Dec 2026 21:23:53 +0000",
+      "pubDate": "Mon, 07 Dec 2026 03:02:33 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
+    },
+    {
+      "title": "Resultado ONPE en La Libertad: Aldo Mariños y Elías Rodríguez disputan segunda vuelta regional",
+      "link": "https://www.infobae.com/peru/2026/12/07/resultado-onpe-en-la-libertad-aldo-marinos-y-elias-rodriguez-disputan-segunda-vuelta-regional/",
+      "source": "Infobae",
+      "pubDate": "Mon, 07 Dec 2026 02:59:07 +0000",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Resultados ONPE en Cajamarca: Edison Carrasco gana a Moisés González en la disputa por la gobernación regional 2027-2030",
+      "link": "https://www.infobae.com/peru/2026/12/07/resultados-onpe-segunda-vuelta-regional-en-cajamarca-edison-carrasco-y-moises-gonzalez-disputan-la-gobernacion-para-2027-2030/",
+      "source": "Infobae",
+      "pubDate": "Mon, 07 Dec 2026 02:45:21 +0000",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Resultados ONPE segunda vuelta regional en Lima Provincias: Andrés Tello y Javier Alvarado disputan la gobernación para 2027-2030",
+      "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-segunda-vuelta-regional-en-lima-provincias-andres-tello-y-javier-alvarado-disputan-la-gobernacion-para-2027-2030/",
+      "source": "Infobae",
+      "pubDate": "Mon, 07 Dec 2026 02:23:28 +0000",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Jorge Barón aclaró que sus dificultades financieras no tienen que ver con la Patria Milagro de Abelardo de la Espriella: “Salimos de la horrible noche”",
+      "link": "https://www.infobae.com/colombia/2026/12/07/jorge-baron-aclaro-que-sus-dificultades-financieras-no-tienen-que-ver-con-la-patria-milagro-de-abelardo-de-la-espriella-salimos-de-la-horrible-noche/",
+      "source": "Infobae",
+      "pubDate": "Mon, 07 Dec 2026 01:13:43 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
       "title": "🔴 En vivo: el discurso de Raphaël Glucksmann en su primer mitin de campaña presidencial en París",
