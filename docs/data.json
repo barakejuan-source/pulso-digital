@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:53:15.686Z",
+  "updatedAt": "2026-12-08T04:53:39.411Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 17,
+      "trendsScore": 15,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 40,
+      "finalScore": 39,
       "momentum": {
-        "value": 0,
+        "value": -2.5,
         "direction": "flat"
       },
-      "probability": 47.1
+      "probability": 46.4
     },
     {
       "id": "abelardo_espriella",
@@ -42,7 +42,7 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 52.9
+      "probability": 53.6
     }
   ],
   "articles": [
@@ -50,31 +50,39 @@
       "title": "Resultados ONPE EN VIVO: conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
       "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
       "source": "Infobae",
-      "pubDate": "Mon, 07 Dec 2026 14:39:21 +0000",
+      "pubDate": "Tue, 08 Dec 2026 03:56:57 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
     },
     {
-      "title": "Presidente Abelardo De La Espriella nombra al director del Dapre, Carlos Ríos, como gobernador ad hoc de Córdoba",
-      "link": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-nombra-al-director-del-dapre-carlos-rios-como-gobernador-ad-hoc-de-cordoba-3607563",
+      "title": "Excandidato presidencial de Honduras teme crisis como Haití y destaca eficacia de incursión militar salvadoreña",
+      "link": "https://www.infobae.com/honduras/2026/12/08/excandidato-presidencial-de-honduras-teme-crisis-como-haiti-y-destaca-eficacia-de-incursion-militar-salvadorena/",
+      "source": "Infobae",
+      "pubDate": "Tue, 08 Dec 2026 03:49:02 +0000",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "'Tampoco se salvó': presidente Abelardo De La Espriella señaló supuesta corrupción en Artesanías de Colombia durante el gobierno de Gustavo Petro",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/tampoco-se-salvo-presidente-abelardo-de-la-espriella-senalo-supuesta-corrupcion-en-artesanias-de-colombia-durante-el-gobierno-de-gustavo-petro-3607706",
       "source": "El Tiempo",
-      "pubDate": "2026-12-07T08:35:50-05:00",
+      "pubDate": "2026-12-07T18:01:23-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella se pronuncia sobre nuevas revelaciones de los ‘sexocontratos’: 'Deberán responder ante la justicia'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-se-pronuncia-sobre-nuevas-revelaciones-de-los-sexocontratos-deberan-responder-ante-la-justicia-3607407",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-06T11:04:10-05:00",
+      "title": "¿Y si tomáramos en serio la cátedra del presidente?",
+      "link": "https://www.lasillavacia.com/red-de-expertos/y-si-tomaramos-en-serio-la-catedra-del-presidente/",
+      "source": "La Silla Vacía",
+      "pubDate": "Mon, 07 Dec 2026 22:32:41 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella se pronunció tras aparición de Juliana Guerrero en los premios 'Café y Política': 'Debe estar en una cárcel'",
-      "link": "https://www.eltiempo.com/politica/congreso/presidente-abelardo-de-la-espriella-se-pronuncio-tras-aparicion-de-juliana-guerrero-en-los-premios-cafe-y-politica-debe-estar-en-una-carcel-3607355",
+      "title": "Cuba: así ha cambiado la operación diplomática y consular de Colombia en la isla tras cuatro meses de la posesión de Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/politica/gobierno/cuba-asi-ha-cambiado-la-operacion-diplomatica-y-consular-de-colombia-en-la-isla-tras-cuatro-meses-de-la-posesion-de-abelardo-de-la-espriella-3607665",
       "source": "El Tiempo",
-      "pubDate": "2026-12-06T09:31:25-05:00",
+      "pubDate": "2026-12-07T13:11:43-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
