@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:53:39.411Z",
+  "updatedAt": "2026-12-08T17:54:19.901Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 15,
+      "trendsScore": 14,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 39,
+      "finalScore": 38,
       "momentum": {
-        "value": -2.5,
+        "value": -2.6,
         "direction": "flat"
       },
-      "probability": 46.4
+      "probability": 45.8
     },
     {
       "id": "abelardo_espriella",
@@ -42,25 +42,33 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 53.6
+      "probability": 54.2
     }
   ],
   "articles": [
     {
-      "title": "Resultados ONPE EN VIVO: conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
+      "title": "Resultados ONPE EN VIVO: así va el conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
       "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
       "source": "Infobae",
-      "pubDate": "Tue, 08 Dec 2026 03:56:57 +0000",
+      "pubDate": "Tue, 08 Dec 2026 17:50:23 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
     },
     {
-      "title": "Excandidato presidencial de Honduras teme crisis como Haití y destaca eficacia de incursión militar salvadoreña",
-      "link": "https://www.infobae.com/honduras/2026/12/08/excandidato-presidencial-de-honduras-teme-crisis-como-haiti-y-destaca-eficacia-de-incursion-militar-salvadorena/",
+      "title": "Gustavo Petro reaccionó a decisión de juez que pidió retirar solicitud para suspender su cuenta de X al Gobierno de Abelardo de la Espriella: “Actitud inconstitucional”",
+      "link": "https://www.infobae.com/colombia/2026/12/08/gustavo-petro-reacciono-a-decision-de-juez-que-pidio-retirar-solicitud-para-suspender-su-cuenta-de-x-al-gobierno-de-abelardo-de-la-espriella-actitud-inconstitucional/",
       "source": "Infobae",
-      "pubDate": "Tue, 08 Dec 2026 03:49:02 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
+      "pubDate": "Tue, 08 Dec 2026 17:22:51 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella lamenta la muerte de Gloria Polanco de Lozada y envió mensaje de solidaridad a su familia: 'Una mujer valerosa'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-lamenta-la-muerte-de-gloria-polanco-de-lozada-y-envio-mensaje-de-solidaridad-a-su-familia-una-mujer-valerosa-3607866",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-08T11:30:49-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
       "title": "'Tampoco se salvó': presidente Abelardo De La Espriella señaló supuesta corrupción en Artesanías de Colombia durante el gobierno de Gustavo Petro",
