@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:28:57.589Z",
+  "updatedAt": "2026-12-09T17:44:49.457Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 15,
+      "trendsScore": 17,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 39,
+      "finalScore": 40,
       "momentum": {
         "value": 2.6,
         "direction": "flat"
       },
-      "probability": 46.4
+      "probability": 47.1
     },
     {
       "id": "abelardo_espriella",
@@ -42,39 +42,63 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 53.6
+      "probability": 52.9
     }
   ],
   "articles": [
     {
-      "title": "Resultados ONPE EN VIVO: así va el conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
-      "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
+      "title": "Abelardo de la Espriella confirmó que no se desmontarán los subsidios al diésel y al Soat en la Ley de Rescate Económico: “No va”",
+      "link": "https://www.infobae.com/colombia/2026/12/09/abelardo-de-la-espriella-confirmo-que-no-se-desmontaran-los-subsidios-al-diesel-y-al-soat-en-la-ley-de-rescate-economico-no-va/",
       "source": "Infobae",
-      "pubDate": "Wed, 09 Dec 2026 01:53:31 +0000",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella lamenta la muerte de Gloria Polanco de Lozada y envió mensaje de solidaridad a su familia: 'Una mujer valerosa'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-lamenta-la-muerte-de-gloria-polanco-de-lozada-y-envio-mensaje-de-solidaridad-a-su-familia-una-mujer-valerosa-3607866",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-08T11:30:49-05:00",
+      "pubDate": "Wed, 09 Dec 2026 17:40:59 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "'Tampoco se salvó': presidente Abelardo De La Espriella señaló supuesta corrupción en Artesanías de Colombia durante el gobierno de Gustavo Petro",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/tampoco-se-salvo-presidente-abelardo-de-la-espriella-senalo-supuesta-corrupcion-en-artesanias-de-colombia-durante-el-gobierno-de-gustavo-petro-3607706",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-07T18:01:23-05:00",
+      "title": "Senador del Pacto Histórico insistió en que aún no está claro qué ha pasado con la plata de las donaciones por el terremoto: “No me intimida Abelardo de la Espriella” ",
+      "link": "https://www.infobae.com/colombia/2026/12/09/senador-del-pacto-historico-insisitio-en-que-aun-no-esta-claro-que-ha-pasado-con-la-plata-de-las-donaciones-por-el-terremoto-no-me-intimida-abelardo-de-la-espriella/",
+      "source": "Infobae",
+      "pubDate": "Wed, 09 Dec 2026 17:37:04 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "¿Y si tomáramos en serio la cátedra del presidente?",
-      "link": "https://www.lasillavacia.com/red-de-expertos/y-si-tomaramos-en-serio-la-catedra-del-presidente/",
+      "title": "Contraloría advirtió que podrían perderse $500 mil millones en programa de Prosperidad Social del Gobierno Petro y esto respondió el gobierno de Abelardo de la Espriella: “Se encontraron retrasos significativos en la ejecució de algunas obras” ",
+      "link": "https://www.infobae.com/colombia/2026/12/09/contraloria-advirtio-que-podrian-perderse-500-mil-millones-en-programa-de-prosperidad-social-del-gobierno-petro-y-esto-respondio-el-gobierno-de-abelardo-de-la-espriella-se-encontraron-retrasos-significativos-en-la-ejecucio-de-algunas-obras/",
+      "source": "Infobae",
+      "pubDate": "Wed, 09 Dec 2026 17:29:32 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Tributaria: gobierno desmonta eliminación de subsidios a Soat y diésel",
+      "link": "https://www.lasillavacia.com/en-vivo/tributaria-gobierno-desmonta-eliminacion-de-subsidios-a-soat-y-diesel/",
       "source": "La Silla Vacía",
-      "pubDate": "Mon, 07 Dec 2026 22:32:41 +0000",
+      "pubDate": "Wed, 09 Dec 2026 17:10:07 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anuncia que no incluirán desmonte del subsidio al ACPM y costo pleno del Soat en ley de rescate fiscal",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-que-no-incluiran-desmonte-del-subsidio-al-acpm-y-costo-pleno-del-soat-en-ley-de-rescate-fiscal-3608089",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-09T11:37:15-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anuncia revisión de esquemas de seguridad y cuestiona gasto de recursos públicos: 'Tener escoltas se volvió moda'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-revision-de-esquemas-de-seguridad-y-cuestiona-el-gasto-de-recursos-publicos-3607969",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-09T07:27:06-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anuncia las medidas para el rescate del sistema de salud: ‘Estamos adoptando decisiones de fondo’",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-las-medidas-para-el-rescate-del-sistema-de-salud-estamos-adoptando-decisiones-de-fondo-3607999",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-09T07:18:52-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }

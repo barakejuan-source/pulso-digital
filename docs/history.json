@@ -21128,6 +21128,23 @@
           "sentiment": 14
         }
       ]
+    },
+    {
+      "date": "2026-12-09T17",
+      "candidates": [
+        {
+          "id": "ivan_cepeda",
+          "trends": 17,
+          "youtube": 100,
+          "sentiment": 9
+        },
+        {
+          "id": "abelardo_espriella",
+          "trends": 100,
+          "youtube": 2,
+          "sentiment": 14
+        }
+      ]
     }
   ]
 }
