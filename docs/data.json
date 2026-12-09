@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:54:19.901Z",
+  "updatedAt": "2026-12-09T03:28:57.589Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 14,
+      "trendsScore": 15,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 38,
+      "finalScore": 39,
       "momentum": {
-        "value": -2.6,
+        "value": 2.6,
         "direction": "flat"
       },
-      "probability": 45.8
+      "probability": 46.4
     },
     {
       "id": "abelardo_espriella",
@@ -42,7 +42,7 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 54.2
+      "probability": 53.6
     }
   ],
   "articles": [
@@ -50,17 +50,9 @@
       "title": "Resultados ONPE EN VIVO: así va el conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
       "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
       "source": "Infobae",
-      "pubDate": "Tue, 08 Dec 2026 17:50:23 +0000",
+      "pubDate": "Wed, 09 Dec 2026 01:53:31 +0000",
       "candidateId": null,
       "candidateColor": "#64748b"
-    },
-    {
-      "title": "Gustavo Petro reaccionó a decisión de juez que pidió retirar solicitud para suspender su cuenta de X al Gobierno de Abelardo de la Espriella: “Actitud inconstitucional”",
-      "link": "https://www.infobae.com/colombia/2026/12/08/gustavo-petro-reacciono-a-decision-de-juez-que-pidio-retirar-solicitud-para-suspender-su-cuenta-de-x-al-gobierno-de-abelardo-de-la-espriella-actitud-inconstitucional/",
-      "source": "Infobae",
-      "pubDate": "Tue, 08 Dec 2026 17:22:51 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
     },
     {
       "title": "Presidente Abelardo De La Espriella lamenta la muerte de Gloria Polanco de Lozada y envió mensaje de solidaridad a su familia: 'Una mujer valerosa'",
@@ -83,14 +75,6 @@
       "link": "https://www.lasillavacia.com/red-de-expertos/y-si-tomaramos-en-serio-la-catedra-del-presidente/",
       "source": "La Silla Vacía",
       "pubDate": "Mon, 07 Dec 2026 22:32:41 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Cuba: así ha cambiado la operación diplomática y consular de Colombia en la isla tras cuatro meses de la posesión de Abelardo De La Espriella",
-      "link": "https://www.eltiempo.com/politica/gobierno/cuba-asi-ha-cambiado-la-operacion-diplomatica-y-consular-de-colombia-en-la-isla-tras-cuatro-meses-de-la-posesion-de-abelardo-de-la-espriella-3607665",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-07T13:11:43-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
