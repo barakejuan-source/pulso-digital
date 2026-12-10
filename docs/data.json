@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:44:49.457Z",
+  "updatedAt": "2026-12-10T07:27:33.782Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 17,
+      "trendsScore": 16,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 40,
+      "finalScore": 39,
       "momentum": {
-        "value": 2.6,
+        "value": -2.5,
         "direction": "flat"
       },
-      "probability": 47.1
+      "probability": 46.4
     },
     {
       "id": "abelardo_espriella",
@@ -42,63 +42,47 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 52.9
+      "probability": 53.6
     }
   ],
   "articles": [
     {
-      "title": "Abelardo de la Espriella confirmó que no se desmontarán los subsidios al diésel y al Soat en la Ley de Rescate Económico: “No va”",
-      "link": "https://www.infobae.com/colombia/2026/12/09/abelardo-de-la-espriella-confirmo-que-no-se-desmontaran-los-subsidios-al-diesel-y-al-soat-en-la-ley-de-rescate-economico-no-va/",
+      "title": "Murió la segunda víctima del atentado contra Abelardo de la Espriella en Pasto: era un adulto mayor y familiar de un funcionario del Ideam",
+      "link": "https://www.infobae.com/colombia/2026/12/10/murio-la-segunda-victima-del-atentado-contra-abelardo-de-la-espriella-en-pasto-era-un-adulto-mayor-y-familiar-de-un-funcionario-del-ideam/",
       "source": "Infobae",
-      "pubDate": "Wed, 09 Dec 2026 17:40:59 +0000",
+      "pubDate": "Thu, 10 Dec 2026 05:55:19 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Senador del Pacto Histórico insistió en que aún no está claro qué ha pasado con la plata de las donaciones por el terremoto: “No me intimida Abelardo de la Espriella” ",
-      "link": "https://www.infobae.com/colombia/2026/12/09/senador-del-pacto-historico-insisitio-en-que-aun-no-esta-claro-que-ha-pasado-con-la-plata-de-las-donaciones-por-el-terremoto-no-me-intimida-abelardo-de-la-espriella/",
+      "title": "Abelardo de la Espriella reveló videos de reuniones entre alias Muñetón y los capturados antes del secuestro en el Éxito de Cartagena",
+      "link": "https://www.infobae.com/colombia/2026/12/10/abelardo-de-la-espriella-revelo-videos-de-reuniones-entre-alias-muneton-y-los-capturados-antes-del-secuestro-en-el-exito-de-cartagena/",
       "source": "Infobae",
-      "pubDate": "Wed, 09 Dec 2026 17:37:04 +0000",
+      "pubDate": "Thu, 10 Dec 2026 05:04:05 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Contraloría advirtió que podrían perderse $500 mil millones en programa de Prosperidad Social del Gobierno Petro y esto respondió el gobierno de Abelardo de la Espriella: “Se encontraron retrasos significativos en la ejecució de algunas obras” ",
-      "link": "https://www.infobae.com/colombia/2026/12/09/contraloria-advirtio-que-podrian-perderse-500-mil-millones-en-programa-de-prosperidad-social-del-gobierno-petro-y-esto-respondio-el-gobierno-de-abelardo-de-la-espriella-se-encontraron-retrasos-significativos-en-la-ejecucio-de-algunas-obras/",
-      "source": "Infobae",
-      "pubDate": "Wed, 09 Dec 2026 17:29:32 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Tributaria: gobierno desmonta eliminación de subsidios a Soat y diésel",
-      "link": "https://www.lasillavacia.com/en-vivo/tributaria-gobierno-desmonta-eliminacion-de-subsidios-a-soat-y-diesel/",
-      "source": "La Silla Vacía",
-      "pubDate": "Wed, 09 Dec 2026 17:10:07 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anuncia que no incluirán desmonte del subsidio al ACPM y costo pleno del Soat en ley de rescate fiscal",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-que-no-incluiran-desmonte-del-subsidio-al-acpm-y-costo-pleno-del-soat-en-ley-de-rescate-fiscal-3608089",
+      "title": "Atentado con dron contra el presidente Abelardo De La Espriella en Pasto, Nariño: secretario de Estado de EE. UU., Marco Rubio, rechazó el ataque",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/atentado-con-dron-contra-el-presidente-abelardo-de-la-espriella-en-pasto-narino-gobierno-ordeno-militarizar-la-ciudad-con-300-policias-militares-3608238",
       "source": "El Tiempo",
-      "pubDate": "2026-12-09T11:37:15-05:00",
+      "pubDate": "2026-12-09T22:15:05-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anuncia revisión de esquemas de seguridad y cuestiona gasto de recursos públicos: 'Tener escoltas se volvió moda'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-revision-de-esquemas-de-seguridad-y-cuestiona-el-gasto-de-recursos-publicos-3607969",
+      "title": "Vicepresidente José Manuel Restrepo se pronuncia sobre el atentado contra el presidente Abelardo De La Espriella en Pasto: 'Nos golpea a todos'",
+      "link": "https://www.eltiempo.com/politica/gobierno/vicepresidente-jose-manuel-restrepo-se-pronuncia-sobre-atentado-contra-abelardo-de-la-espriella-en-pasto-nos-golpea-a-todos-3608204",
       "source": "El Tiempo",
-      "pubDate": "2026-12-09T07:27:06-05:00",
+      "pubDate": "2026-12-09T17:31:07-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anuncia las medidas para el rescate del sistema de salud: ‘Estamos adoptando decisiones de fondo’",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-las-medidas-para-el-rescate-del-sistema-de-salud-estamos-adoptando-decisiones-de-fondo-3607999",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-09T07:18:52-05:00",
+      "title": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
+      "source": "France 24",
+      "pubDate": "Wed, 09 Dec 2026 20:57:30 GMT",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
