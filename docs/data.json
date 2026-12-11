@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:17:40.204Z",
+  "updatedAt": "2026-12-11T17:50:31.406Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 13,
+      "trendsScore": 14,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -18,7 +18,7 @@
       "youtubeViews": 986388,
       "finalScore": 38,
       "momentum": {
-        "value": -2.6,
+        "value": 0,
         "direction": "flat"
       },
       "probability": 45.8
@@ -45,5 +45,38 @@
       "probability": 54.2
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "title": "Presidente Abelardo de la Espriella reclama a Iván Cepeda y Gustavo Petro por su silencio tras el fallido atentado en su contra en Pasto",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-reclama-a-ivan-cepeda-y-gustavo-petro-por-su-silencio-tras-el-fallido-atentado-en-su-contra-en-pasto-3608660",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T11:12:31-05:00",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "'Sospechoso silencio de Petro', dice en nueva carta el excanciller Álvaro Leyva en rechazo al atentado contra Abelardo De la Espriella en Pasto",
+      "link": "https://www.eltiempo.com/politica/partidos-politicos/sospechoso-silencio-de-gustavo-petro-dice-en-nueva-carta-el-excanciller-alvaro-leyva-en-rechazo-a-atentado-contra-abelardo-de-la-espriella-en-pasto-3608638",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T10:40:43-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anuncia recompensa de $4.000 millones por alias Bruno, señalado de coordinar apoyo criminal del 'clan del Golfo'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-recompensa-de-4-000-millones-por-alias-bruno-senalado-de-coordinar-apoyo-criminal-del-clan-del-golfo-3608553",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T07:43:00-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anunció la creación del 'Plan Nacional contra el Reclutamiento de Menores', que llegará a 150 municipios del país",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-anuncio-la-creacion-del-plan-nacional-contra-el-reclutamiento-de-menores-estara-activo-en-150-municipios-del-pais-3608545",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T06:05:54-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    }
+  ]
 }
