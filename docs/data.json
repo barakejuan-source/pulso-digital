@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:27:33.782Z",
+  "updatedAt": "2026-12-11T01:17:40.204Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 16,
+      "trendsScore": 13,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 39,
+      "finalScore": 38,
       "momentum": {
-        "value": -2.5,
+        "value": -2.6,
         "direction": "flat"
       },
-      "probability": 46.4
+      "probability": 45.8
     },
     {
       "id": "abelardo_espriella",
@@ -42,49 +42,8 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 53.6
+      "probability": 54.2
     }
   ],
-  "articles": [
-    {
-      "title": "Murió la segunda víctima del atentado contra Abelardo de la Espriella en Pasto: era un adulto mayor y familiar de un funcionario del Ideam",
-      "link": "https://www.infobae.com/colombia/2026/12/10/murio-la-segunda-victima-del-atentado-contra-abelardo-de-la-espriella-en-pasto-era-un-adulto-mayor-y-familiar-de-un-funcionario-del-ideam/",
-      "source": "Infobae",
-      "pubDate": "Thu, 10 Dec 2026 05:55:19 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Abelardo de la Espriella reveló videos de reuniones entre alias Muñetón y los capturados antes del secuestro en el Éxito de Cartagena",
-      "link": "https://www.infobae.com/colombia/2026/12/10/abelardo-de-la-espriella-revelo-videos-de-reuniones-entre-alias-muneton-y-los-capturados-antes-del-secuestro-en-el-exito-de-cartagena/",
-      "source": "Infobae",
-      "pubDate": "Thu, 10 Dec 2026 05:04:05 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Atentado con dron contra el presidente Abelardo De La Espriella en Pasto, Nariño: secretario de Estado de EE. UU., Marco Rubio, rechazó el ataque",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/atentado-con-dron-contra-el-presidente-abelardo-de-la-espriella-en-pasto-narino-gobierno-ordeno-militarizar-la-ciudad-con-300-policias-militares-3608238",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-09T22:15:05-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Vicepresidente José Manuel Restrepo se pronuncia sobre el atentado contra el presidente Abelardo De La Espriella en Pasto: 'Nos golpea a todos'",
-      "link": "https://www.eltiempo.com/politica/gobierno/vicepresidente-jose-manuel-restrepo-se-pronuncia-sobre-atentado-contra-abelardo-de-la-espriella-en-pasto-nos-golpea-a-todos-3608204",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-09T17:31:07-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
-      "source": "France 24",
-      "pubDate": "Wed, 09 Dec 2026 20:57:30 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    }
-  ]
+  "articles": []
 }
