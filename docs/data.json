@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:50:31.406Z",
+  "updatedAt": "2026-12-12T09:16:59.331Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 14,
+      "trendsScore": 11,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 38,
+      "finalScore": 37,
       "momentum": {
-        "value": 0,
+        "value": -2.6,
         "direction": "flat"
       },
-      "probability": 45.8
+      "probability": 45.1
     },
     {
       "id": "abelardo_espriella",
@@ -42,10 +42,42 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 54.2
+      "probability": 54.9
     }
   ],
   "articles": [
+    {
+      "title": "Presidente Abelardo De La Espriella aseguró que no utilizará sus facultades presidenciales para presionar a la justicia",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-aseguro-que-no-utilizara-sus-facultades-presidenciales-para-presionar-a-la-justicia-y-pidio-respetar-las-ramas-del-poder-3608799",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T21:42:33-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Los mensajes que deja la salida de José Félix Lafaurie de Fedegán tras choques con el gobierno Abelardo De La Espriella",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/los-mensajes-que-deja-la-salida-de-jose-felix-lafaurie-de-fedegan-tras-choques-con-el-gobierno-abelardo-de-la-espriella-3608779",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T19:23:13-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Duerma informado con las claves de este 11 de diciembre de 2026",
+      "link": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-11-de-diciembre-de-2026/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sat, 12 Dec 2026 00:00:00 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Abelardo De La Espriella condena atentado en El Paujil, Caquetá, y anuncia reforzamiento de la seguridad: '¡El terrorismo no nos va a doblegar!'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-condena-atentado-en-el-paujil-caqueta-y-anuncia-reforzamiento-de-la-seguridad-el-terrorismo-no-nos-va-a-doblegar-3608721",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-11T14:13:12-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
     {
       "title": "Presidente Abelardo de la Espriella reclama a Iván Cepeda y Gustavo Petro por su silencio tras el fallido atentado en su contra en Pasto",
       "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-reclama-a-ivan-cepeda-y-gustavo-petro-por-su-silencio-tras-el-fallido-atentado-en-su-contra-en-pasto-3608660",
@@ -59,22 +91,6 @@
       "link": "https://www.eltiempo.com/politica/partidos-politicos/sospechoso-silencio-de-gustavo-petro-dice-en-nueva-carta-el-excanciller-alvaro-leyva-en-rechazo-a-atentado-contra-abelardo-de-la-espriella-en-pasto-3608638",
       "source": "El Tiempo",
       "pubDate": "2026-12-11T10:40:43-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anuncia recompensa de $4.000 millones por alias Bruno, señalado de coordinar apoyo criminal del 'clan del Golfo'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-recompensa-de-4-000-millones-por-alias-bruno-senalado-de-coordinar-apoyo-criminal-del-clan-del-golfo-3608553",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-11T07:43:00-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anunció la creación del 'Plan Nacional contra el Reclutamiento de Menores', que llegará a 150 municipios del país",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-anuncio-la-creacion-del-plan-nacional-contra-el-reclutamiento-de-menores-estara-activo-en-150-municipios-del-pais-3608545",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-11T06:05:54-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
