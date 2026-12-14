@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:44:16.851Z",
+  "updatedAt": "2026-12-14T06:12:38.209Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 10,
+      "trendsScore": 4,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 37,
+      "finalScore": 34,
       "momentum": {
-        "value": 2.8,
-        "direction": "flat"
+        "value": -8.1,
+        "direction": "down"
       },
-      "probability": 45.1
+      "probability": 43
     },
     {
       "id": "abelardo_espriella",
@@ -42,23 +42,31 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 54.9
+      "probability": 57
     }
   ],
   "articles": [
     {
-      "title": "Abelardo De La Espriella, el ‘outsider’ que hoy gobierna a Colombia / El personaje nacional del 2026",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-el-outsider-que-hoy-gobierna-a-colombia-el-personaje-nacional-del-3608922",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-13T10:20:32-05:00",
+      "title": "Abelardo de la Espriella calificó de “afrenta a la democracia” sanción de la JEP contra ministra de Minas",
+      "link": "https://www.infobae.com/colombia/2026/12/14/abelardo-de-la-espriella-califico-de-afrenta-a-la-democracia-sancion-de-la-jep-contra-ministra-de-minas/",
+      "source": "Infobae",
+      "pubDate": "Mon, 14 Dec 2026 04:14:19 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Capturaron en Medellín a ciudadano francés con circular roja de Interpol: es señalado de liderar una red de narcotráfico desde Colombia hacia Europa",
-      "link": "https://www.infobae.com/colombia/2026/12/13/capturaron-en-medellin-a-ciudadano-frances-con-circular-roja-de-interpol-es-senalado-de-liderar-una-red-de-narcotrafico-desde-colombia-hacia-europa/",
-      "source": "Infobae",
-      "pubDate": "Sun, 13 Dec 2026 15:19:21 +0000",
+      "title": "Francia: la campaña presidencial se intensifica a cuatro meses de las elecciones",
+      "link": "https://www.france24.com/es/video/20261213-francia-la-campa%C3%B1a-presidencial-se-intensifica-a-cuatro-meses-de-las-elecciones",
+      "source": "France 24",
+      "pubDate": "Sun, 13 Dec 2026 22:37:01 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
+      "title": "Abelardo De La Espriella anuncia llegada de cinco helicópteros Black Hawk de Estados Unidos a Colombia y compra de sistemas antidrones: 'Prioridad'",
+      "link": "https://www.eltiempo.com/politica/gobierno/abelardo-de-la-espriella-anuncia-llegada-de-cinco-helicopteros-black-hawk-de-estados-unidos-a-colombia-y-compra-de-sistemas-antidrones-prioridad-3609059",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-13T17:03:42-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -66,41 +74,25 @@
       "title": "María Fernanda Cabal habla de la salida de José Félix Lafaurie de Fedegán: ‘Hay una tendencia a acumular poder que hace mucho daño en una democracia’",
       "link": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-habla-de-la-salida-de-jose-felix-lafaurie-de-fedegan-hay-una-tendencia-a-acumular-poder-que-hace-mucho-dano-en-una-democracia-3608913",
       "source": "El Tiempo",
-      "pubDate": "2026-12-13T10:18:09-05:00",
+      "pubDate": "2026-12-13T14:21:45-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Abelardo de la Espriella rechazó el ataque con drones en Ábrego, Norte de Santander, que dejó seis militares muertos y cuatro heridos: “Los vamos a perseguir”",
-      "link": "https://www.infobae.com/colombia/2026/12/13/abelardo-de-la-espriella-rechazo-el-ataque-con-drones-en-abrego-norte-de-santander-que-dejo-seis-militares-muertos-los-vamos-a-perseguir/",
-      "source": "Infobae",
-      "pubDate": "Sun, 13 Dec 2026 14:55:01 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Los últimos días de la tauromaquia en Colombia: ¿qué viene con el fin del 'olé'?",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261213-los-%C3%BAltimos-d%C3%ADas-de-la-tauromaquia-en-colombia-qu%C3%A9-viene-con-el-fin-del-ol%C3%A9",
+      "title": "Informe desde Lyon: David Lisnard habla de menos impuestos y mano dura con la migración",
+      "link": "https://www.france24.com/es/video/20261213-informe-desde-lyon-david-lisnard-habla-de-menos-impuestos-y-mano-dura-con-la-migraci%C3%B3n-en-su-mitin",
       "source": "France 24",
-      "pubDate": "Sun, 13 Dec 2026 00:56:27 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
+      "pubDate": "Sun, 13 Dec 2026 19:00:03 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
     },
     {
-      "title": "Abelardo De La Espriella anuncia captura de cinco integrantes de la banda criminal 'La Terraza' en Medellín, incluidos dos cabecillas: 'Se acabó'",
-      "link": "https://www.eltiempo.com/colombia/medellin/abelardo-de-la-espriella-anuncia-captura-de-cinco-integrantes-de-la-banda-criminal-la-terraza-en-medellin-incluidos-dos-cabecillas-se-acabo-3608945",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-12T19:12:07-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Abelardo De La Espriella anunció ayuda económica para Melany, niña con parálisis afectada por el terremoto en Colombia: 'Doné mi salario y mi prima'",
-      "link": "https://www.eltiempo.com/politica/gobierno/abelardo-de-la-espriella-anuncio-ayuda-economica-para-melany-nina-con-paralisis-afectada-por-el-terremoto-en-colombia-done-mi-salario-y-mi-prima-3608938",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-12T16:50:05-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
+      "title": "En carta abierta, De la Espriella se va en contra de Petro y Cepeda",
+      "link": "https://www.lasillavacia.com/en-vivo/en-carta-abierta-de-la-espriella-se-va-en-contra-de-petro-y-cepeda/",
+      "source": "La Silla Vacía",
+      "pubDate": "Sun, 13 Dec 2026 18:08:18 +0000",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
     }
   ]
 }
