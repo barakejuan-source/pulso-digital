@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:12:38.209Z",
+  "updatedAt": "2026-12-15T04:42:56.117Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 4,
+      "trendsScore": 1,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 34,
+      "finalScore": 33,
       "momentum": {
-        "value": -8.1,
-        "direction": "down"
+        "value": -2.9,
+        "direction": "flat"
       },
-      "probability": 43
+      "probability": 42.3
     },
     {
       "id": "abelardo_espriella",
@@ -42,57 +42,41 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 57
+      "probability": 57.7
     }
   ],
   "articles": [
     {
-      "title": "Abelardo de la Espriella calificó de “afrenta a la democracia” sanción de la JEP contra ministra de Minas",
-      "link": "https://www.infobae.com/colombia/2026/12/14/abelardo-de-la-espriella-califico-de-afrenta-a-la-democracia-sancion-de-la-jep-contra-ministra-de-minas/",
-      "source": "Infobae",
-      "pubDate": "Mon, 14 Dec 2026 04:14:19 +0000",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Francia: la campaña presidencial se intensifica a cuatro meses de las elecciones",
-      "link": "https://www.france24.com/es/video/20261213-francia-la-campa%C3%B1a-presidencial-se-intensifica-a-cuatro-meses-de-las-elecciones",
-      "source": "France 24",
-      "pubDate": "Sun, 13 Dec 2026 22:37:01 GMT",
-      "candidateId": null,
-      "candidateColor": "#64748b"
-    },
-    {
-      "title": "Abelardo De La Espriella anuncia llegada de cinco helicópteros Black Hawk de Estados Unidos a Colombia y compra de sistemas antidrones: 'Prioridad'",
-      "link": "https://www.eltiempo.com/politica/gobierno/abelardo-de-la-espriella-anuncia-llegada-de-cinco-helicopteros-black-hawk-de-estados-unidos-a-colombia-y-compra-de-sistemas-antidrones-prioridad-3609059",
+      "title": "Presidente Abelardo De La Espriella afirmó que Colombia recuperó 22.000 km² de mar territorial con decreto que define líneas de base de San Andrés",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-asegura-que-colombia-recupero-22-000-kilometros-cuadrados-de-mar-en-san-andres-tras-firmar-decreto-sobre-soberania-maritima-3609375",
       "source": "El Tiempo",
-      "pubDate": "2026-12-13T17:03:42-05:00",
+      "pubDate": "2026-12-14T23:03:09-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "María Fernanda Cabal habla de la salida de José Félix Lafaurie de Fedegán: ‘Hay una tendencia a acumular poder que hace mucho daño en una democracia’",
-      "link": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-habla-de-la-salida-de-jose-felix-lafaurie-de-fedegan-hay-una-tendencia-a-acumular-poder-que-hace-mucho-dano-en-una-democracia-3608913",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-13T14:21:45-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Informe desde Lyon: David Lisnard habla de menos impuestos y mano dura con la migración",
-      "link": "https://www.france24.com/es/video/20261213-informe-desde-lyon-david-lisnard-habla-de-menos-impuestos-y-mano-dura-con-la-migraci%C3%B3n-en-su-mitin",
+      "title": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
       "source": "France 24",
-      "pubDate": "Sun, 13 Dec 2026 19:00:03 GMT",
-      "candidateId": null,
-      "candidateColor": "#64748b"
+      "pubDate": "Tue, 15 Dec 2026 02:22:37 GMT",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     },
     {
-      "title": "En carta abierta, De la Espriella se va en contra de Petro y Cepeda",
-      "link": "https://www.lasillavacia.com/en-vivo/en-carta-abierta-de-la-espriella-se-va-en-contra-de-petro-y-cepeda/",
-      "source": "La Silla Vacía",
-      "pubDate": "Sun, 13 Dec 2026 18:08:18 +0000",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
+      "title": "Informe desde Bogotá: la escalada de violencia pone a prueba la estrategia de De la Espriella",
+      "link": "https://www.france24.com/es/video/20261214-informe-desde-bogot%C3%A1-la-escalada-de-violencia-pone-a-prueba-la-estrategia-de-de-la-espriella",
+      "source": "France 24",
+      "pubDate": "Mon, 14 Dec 2026 23:02:25 GMT",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "#ElFiltro: es falso que el presidente Abelardo De la Espriella construyó y entregó en tres meses la cárcel de Riohacha",
+      "link": "https://www.eltiempo.com/politica/gobierno/elfiltro-es-falso-que-el-presidente-abelardo-de-la-espriella-construyo-y-entrego-en-tres-meses-la-carcel-de-riohacha-3609311",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-14T16:19:02-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
     }
   ]
 }
