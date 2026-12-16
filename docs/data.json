@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:42:56.117Z",
+  "updatedAt": "2026-12-16T02:03:53.066Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 1,
+      "trendsScore": 16,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 33,
+      "finalScore": 39,
       "momentum": {
-        "value": -2.9,
-        "direction": "flat"
+        "value": 18.2,
+        "direction": "up"
       },
-      "probability": 42.3
+      "probability": 46.4
     },
     {
       "id": "abelardo_espriella",
@@ -42,39 +42,47 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 57.7
+      "probability": 53.6
     }
   ],
   "articles": [
     {
-      "title": "Presidente Abelardo De La Espriella afirmó que Colombia recuperó 22.000 km² de mar territorial con decreto que define líneas de base de San Andrés",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-asegura-que-colombia-recupero-22-000-kilometros-cuadrados-de-mar-en-san-andres-tras-firmar-decreto-sobre-soberania-maritima-3609375",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-14T23:03:09-05:00",
+      "title": "Abelardo de la Espriella aseguró que el embajador de Cuba en Colombia salió del país rumbo a Caracas, Venezuela ",
+      "link": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-aseguro-que-el-embajador-de-cuba-en-colombia-salio-del-pais-rumbo-a-caracas-venezuela/",
+      "source": "Infobae",
+      "pubDate": "Wed, 16 Dec 2026 01:51:52 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+      "title": "Senadores protagonizaron discusión por fuertes señalamientos de Iván Cepeda, quien afirmó que algunos ministros estaban haciendo “negocios” con el Congreso",
+      "link": "https://www.infobae.com/colombia/2026/12/16/senadores-protagonizaron-discusion-por-fuertes-senalamientos-de-ivan-cepeda-quien-afirmo-que-algunos-ministros-estaban-haciendo-negocios-con-el-congreso/",
+      "source": "Infobae",
+      "pubDate": "Wed, 16 Dec 2026 01:33:17 +0000",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "Abelardo de la Espriella exige salida inmediata del embajador de Cuba en Colombia",
+      "link": "https://www.france24.com/es/video/20261215-abelardo-de-la-espriella-exige-salida-inmediata-del-embajador-de-cuba-en-colombia",
       "source": "France 24",
-      "pubDate": "Tue, 15 Dec 2026 02:22:37 GMT",
+      "pubDate": "Tue, 15 Dec 2026 21:20:49 GMT",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Informe desde Bogotá: la escalada de violencia pone a prueba la estrategia de De la Espriella",
-      "link": "https://www.france24.com/es/video/20261214-informe-desde-bogot%C3%A1-la-escalada-de-violencia-pone-a-prueba-la-estrategia-de-de-la-espriella",
-      "source": "France 24",
-      "pubDate": "Mon, 14 Dec 2026 23:02:25 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "#ElFiltro: es falso que el presidente Abelardo De la Espriella construyó y entregó en tres meses la cárcel de Riohacha",
-      "link": "https://www.eltiempo.com/politica/gobierno/elfiltro-es-falso-que-el-presidente-abelardo-de-la-espriella-construyo-y-entrego-en-tres-meses-la-carcel-de-riohacha-3609311",
+      "title": "'Colombia no puede patrocinar regímenes autoritarios': vicepresidente José Manuel Restrepo sobre ruptura de relaciones con Cuba y Nicaragua",
+      "link": "https://www.eltiempo.com/politica/gobierno/colombia-no-puede-patrocinar-regimenes-autoritarios-vicepresidente-jose-manuel-restrepo-sobre-ruptura-de-relaciones-con-cuba-y-nicaragua-3609564",
       "source": "El Tiempo",
-      "pubDate": "2026-12-14T16:19:02-05:00",
+      "pubDate": "2026-12-15T14:42:32-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Embajador de Cuba en Colombia, Carlos de Céspedes Piedra, habló antes de dejar el país tras ruptura de relaciones diplomáticas: 'Muy agradecido'",
+      "link": "https://www.eltiempo.com/politica/gobierno/embajador-de-cuba-carlos-de-cespedes-piedra-hablo-antes-de-dejar-colombia-tras-ruptura-de-relaciones-diplomaticas-muy-agradecido-3609513",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-15T12:39:55-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
