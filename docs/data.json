@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:12:01.840Z",
+  "updatedAt": "2026-12-16T22:58:56.012Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 13,
+      "trendsScore": 7,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 38,
+      "finalScore": 36,
       "momentum": {
-        "value": -2.6,
+        "value": -5.3,
         "direction": "flat"
       },
-      "probability": 45.8
+      "probability": 44.4
     },
     {
       "id": "abelardo_espriella",
@@ -42,23 +42,55 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 54.2
+      "probability": 55.6
     }
   ],
   "articles": [
     {
-      "title": "Abelardo de la Espriella cuestionó la ausencia de tres alcaldes en un consejo de seguridad del Meta y hasta ordenó investigar a uno: “Llevan años quejándose y no aparecen” ",
-      "link": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-cuestiono-la-ausencia-de-tres-alcaldes-en-un-consejo-de-seguridad-del-meta-y-hasta-ordeno-investigar-a-uno-llevan-anos-quejandose-y-no-aparecen/",
+      "title": "Video | Abelardo de la Espriella rompió el protocolo para compartir con niños en medio de su agenda en Córdoba: “Me conmueven profundamente”",
+      "link": "https://www.infobae.com/colombia/2026/12/16/video-abelardo-de-la-espriella-rompio-el-protocolo-para-compartir-con-ninos-en-medio-de-su-agenda-en-cordoba-me-conmueven-profundamente/",
       "source": "Infobae",
-      "pubDate": "Wed, 16 Dec 2026 15:02:11 +0000",
+      "pubDate": "Wed, 16 Dec 2026 22:45:57 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anunció que el embajador de Cuba, Carlos de Céspedes, ya abandonó Colombia: 'Bienvenido a la Patria Milagro'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-el-embajador-de-cuba-carlos-de-cespedes-ya-abandono-colombia-bienvenido-a-la-patria-milagro-3609691",
+      "title": "La Fiscalía compulsó copias a la Corte Suprema para que determine si Iván Cepeda debe ser investigado por presuntas irregularidades en su campaña de 2025",
+      "link": "https://www.infobae.com/colombia/2026/12/16/la-fiscalia-compulso-copias-a-la-corte-suprema-para-que-determine-si-ivan-cepeda-debe-ser-investigado-por-presuntas-irregularidades-en-su-campana-de-2025/",
+      "source": "Infobae",
+      "pubDate": "Wed, 16 Dec 2026 22:42:07 +0000",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "Lista la resolución a Congreso del Pacto: será del 9 al 11 de abril de 2027",
+      "link": "https://www.lasillavacia.com/en-vivo/lista-la-resolucion-a-congreso-del-pacto-sera-del-9-al-11-de-abril-de-2027/",
+      "source": "La Silla Vacía",
+      "pubDate": "Wed, 16 Dec 2026 22:35:00 +0000",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "Abelardo De La Espriella lanzó advertencia tras captura de 'Crosty', quinto implicado en el atentado en su contra en Nariño: 'Se equivocaron conmigo'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-lanzo-advertencia-tras-captura-de-crosty-quinto-implicado-en-el-atentado-en-su-contra-en-narino-se-equivocaron-conmigo-3609882",
       "source": "El Tiempo",
-      "pubDate": "2026-12-16T06:13:57-05:00",
+      "pubDate": "2026-12-16T17:30:04-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Capturan a Yahir Acuña por presuntas irregularidades en contratos",
+      "link": "https://www.lasillavacia.com/en-vivo/capturan-a-yahir-acuna-por-presuntas-irregularidades-en-contratos-con-bomberos/",
+      "source": "La Silla Vacía",
+      "pubDate": "Wed, 16 Dec 2026 21:08:40 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella envía fuerte mensaje a capturados por el fallido atentado en Pasto: 'Siete pisos bajo tierra en una cárcel'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-envia-fuerte-mensaje-a-capturados-por-el-fallido-atentado-en-pasto-siete-pisos-bajo-tierra-en-una-carcel-3609832",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-16T14:13:44-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
