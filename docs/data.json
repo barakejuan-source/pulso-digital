@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:03:53.066Z",
+  "updatedAt": "2026-12-16T15:12:01.840Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 16,
+      "trendsScore": 13,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -16,12 +16,12 @@
         "neutral": 28
       },
       "youtubeViews": 986388,
-      "finalScore": 39,
+      "finalScore": 38,
       "momentum": {
-        "value": 18.2,
-        "direction": "up"
+        "value": -2.6,
+        "direction": "flat"
       },
-      "probability": 46.4
+      "probability": 45.8
     },
     {
       "id": "abelardo_espriella",
@@ -42,47 +42,23 @@
         "value": 0,
         "direction": "flat"
       },
-      "probability": 53.6
+      "probability": 54.2
     }
   ],
   "articles": [
     {
-      "title": "Abelardo de la Espriella aseguró que el embajador de Cuba en Colombia salió del país rumbo a Caracas, Venezuela ",
-      "link": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-aseguro-que-el-embajador-de-cuba-en-colombia-salio-del-pais-rumbo-a-caracas-venezuela/",
+      "title": "Abelardo de la Espriella cuestionó la ausencia de tres alcaldes en un consejo de seguridad del Meta y hasta ordenó investigar a uno: “Llevan años quejándose y no aparecen” ",
+      "link": "https://www.infobae.com/colombia/2026/12/16/abelardo-de-la-espriella-cuestiono-la-ausencia-de-tres-alcaldes-en-un-consejo-de-seguridad-del-meta-y-hasta-ordeno-investigar-a-uno-llevan-anos-quejandose-y-no-aparecen/",
       "source": "Infobae",
-      "pubDate": "Wed, 16 Dec 2026 01:51:52 +0000",
+      "pubDate": "Wed, 16 Dec 2026 15:02:11 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Senadores protagonizaron discusión por fuertes señalamientos de Iván Cepeda, quien afirmó que algunos ministros estaban haciendo “negocios” con el Congreso",
-      "link": "https://www.infobae.com/colombia/2026/12/16/senadores-protagonizaron-discusion-por-fuertes-senalamientos-de-ivan-cepeda-quien-afirmo-que-algunos-ministros-estaban-haciendo-negocios-con-el-congreso/",
-      "source": "Infobae",
-      "pubDate": "Wed, 16 Dec 2026 01:33:17 +0000",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
-    },
-    {
-      "title": "Abelardo de la Espriella exige salida inmediata del embajador de Cuba en Colombia",
-      "link": "https://www.france24.com/es/video/20261215-abelardo-de-la-espriella-exige-salida-inmediata-del-embajador-de-cuba-en-colombia",
-      "source": "France 24",
-      "pubDate": "Tue, 15 Dec 2026 21:20:49 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "'Colombia no puede patrocinar regímenes autoritarios': vicepresidente José Manuel Restrepo sobre ruptura de relaciones con Cuba y Nicaragua",
-      "link": "https://www.eltiempo.com/politica/gobierno/colombia-no-puede-patrocinar-regimenes-autoritarios-vicepresidente-jose-manuel-restrepo-sobre-ruptura-de-relaciones-con-cuba-y-nicaragua-3609564",
+      "title": "Presidente Abelardo De La Espriella anunció que el embajador de Cuba, Carlos de Céspedes, ya abandonó Colombia: 'Bienvenido a la Patria Milagro'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-el-embajador-de-cuba-carlos-de-cespedes-ya-abandono-colombia-bienvenido-a-la-patria-milagro-3609691",
       "source": "El Tiempo",
-      "pubDate": "2026-12-15T14:42:32-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Embajador de Cuba en Colombia, Carlos de Céspedes Piedra, habló antes de dejar el país tras ruptura de relaciones diplomáticas: 'Muy agradecido'",
-      "link": "https://www.eltiempo.com/politica/gobierno/embajador-de-cuba-carlos-de-cespedes-piedra-hablo-antes-de-dejar-colombia-tras-ruptura-de-relaciones-diplomaticas-muy-agradecido-3609513",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-15T12:39:55-05:00",
+      "pubDate": "2026-12-16T06:13:57-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
