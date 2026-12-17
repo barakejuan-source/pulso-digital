@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:54:04.517Z",
+  "updatedAt": "2026-12-17T23:27:57.004Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -47,18 +47,34 @@
   ],
   "articles": [
     {
-      "title": "Este es el impuesto que impactaría a los viajeros que hacen reservas turísticas por plataformas digitales como AirBnb, incluido en la ley de Rescate de Abelardo de la Espriella",
-      "link": "https://www.infobae.com/colombia/2026/12/17/este-es-el-impuesto-que-impactaria-a-los-viajeros-que-hacen-reservas-turisticas-por-plataformas-digitales-como-airbnb-incluido-en-la-ley-de-rescate-de-abelardo-de-la-espriella/",
+      "title": "Canciller Bruno Rodríguez recibe en La Habana al embajador cubano expulsado de Colombia",
+      "link": "https://www.infobae.com/cuba/2026/12/17/canciller-bruno-rodriguez-recibe-en-la-habana-al-embajador-cubano-expulsado-de-colombia/",
       "source": "Infobae",
-      "pubDate": "Thu, 17 Dec 2026 18:18:12 +0000",
+      "pubDate": "Thu, 17 Dec 2026 22:55:10 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Vicepresidente del Senado advirtió posibles riesgos que enfrentarían productores de pollo y arroz de Colombia tras acuerdo comercial con Estados Unidos: “De un plumazo”",
-      "link": "https://www.infobae.com/colombia/2026/12/17/vicepresidente-del-senado-advirtio-posibles-riesgos-que-enfrentarian-productores-de-pollo-y-arroz-de-colombia-tras-acuerdo-comercial-con-estados-unidos-de-un-plumazo/",
-      "source": "Infobae",
-      "pubDate": "Thu, 17 Dec 2026 18:14:54 +0000",
+      "title": "'No permitiré que diferencias de criterio que puedan existir entre nosotros afecten la atención de ciudades': Abelardo De La Espriella a Asocapitales",
+      "link": "https://www.eltiempo.com/politica/gobierno/no-permitire-que-diferencias-de-criterio-que-puedan-existir-entre-nosotros-afecten-la-atencion-de-ciudades-abelardo-de-la-espriella-a-asocapitales-3610160",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-17T15:16:56-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Asocapitales expresa su apoyo al presidente Abelardo De La Espriella para el trámite de la ley de rescate fiscal",
+      "link": "https://www.eltiempo.com/politica/partidos-politicos/asocapitales-expresa-su-apoyo-al-presidente-abelardo-de-la-espriella-para-el-tramite-de-la-ley-de-rescate-fiscal-3610153",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-17T14:42:39-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella anuncia pago doble de Colombia Mayor antes de Navidad: 2,8 millones de adultos mayores recibirán el subsidio",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-pago-doble-de-colombia-mayor-antes-de-navidad-2-8-millones-de-adultos-mayores-recibiran-el-subsidio-3610052",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-17T14:23:44-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -79,28 +95,12 @@
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anuncia pago doble de Colombia Mayor antes de Navidad: 2,8 millones de adultos mayores recibirán el subsidio",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-pago-doble-de-colombia-mayor-antes-de-navidad-2-8-millones-de-adultos-mayores-recibiran-el-subsidio-3610052",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-17T11:18:59-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
       "title": "Presidente Abelardo De La Espriella anuncia que desarticularon cinco estructuras criminales en medio de ofensiva contra el narcotráfico en Colombia",
       "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-ofensiva-contra-el-narcotrafico-en-colombia-cinco-estructuras-criminales-fueron-desarticuladas-3610036",
       "source": "El Tiempo",
       "pubDate": "2026-12-17T10:09:10-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
-      "source": "France 24",
-      "pubDate": "Thu, 17 Dec 2026 10:35:40 GMT",
-      "candidateId": null,
-      "candidateColor": "#64748b"
     }
   ]
 }
