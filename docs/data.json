@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:09:49.310Z",
+  "updatedAt": "2026-12-17T12:40:14.599Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -7,7 +7,7 @@
       "name": "Iván Cepeda",
       "party": "Pacto Histórico",
       "color": "#E63946",
-      "trendsScore": 9,
+      "trendsScore": 8,
       "youtubeScore": 100,
       "sentimentScore": 9,
       "sentimentPct": {
@@ -47,6 +47,46 @@
   ],
   "articles": [
     {
+      "title": "Desayune informado con las movidas de este 17 de diciembre de 2026",
+      "link": "https://www.lasillavacia.com/en-vivo/desayune-informado-con-las-movidas-de-este-17-de-diciembre-de-2026/",
+      "source": "La Silla Vacía",
+      "pubDate": "Thu, 17 Dec 2026 12:35:12 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Capturaron a Yahir Acuña, alcalde de Sincelejo, y sus simpatizantes salieron a las calles para exigir su liberación: “El pueblo está contigo”",
+      "link": "https://www.infobae.com/colombia/2026/12/17/capturaron-a-yahir-acuna-alcalde-de-sincelejo-y-sus-simpatizantes-salieron-a-las-calles-para-exigir-su-liberacion-el-pueblo-esta-contigo/",
+      "source": "Infobae",
+      "pubDate": "Thu, 17 Dec 2026 12:30:46 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "A $4.000 millones sube la recompensa por alias Gabino, uno de los máximos cabecillas del ELN ",
+      "link": "https://www.infobae.com/colombia/2026/12/17/a-4000-millones-sube-la-recompensa-por-alias-gabino-uno-de-los-maximos-cabecillas-del-eln/",
+      "source": "Infobae",
+      "pubDate": "Thu, 17 Dec 2026 12:27:37 +0000",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Las razones por las que la Fiscalía compulsó copias a la Corte Suprema en el caso de Iván Cepeda: la entidad respondió a los señalamientos del senador",
+      "link": "https://www.eltiempo.com/politica/congreso/las-razones-por-las-que-la-fiscalia-compulso-copias-a-la-corte-suprema-en-el-caso-de-ivan-cepeda-la-entidad-respondio-a-los-senalamientos-del-senador-3609902",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-17T05:57:19-05:00",
+      "candidateId": "ivan_cepeda",
+      "candidateColor": "#E63946"
+    },
+    {
+      "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
+      "source": "France 24",
+      "pubDate": "Thu, 17 Dec 2026 10:35:40 GMT",
+      "candidateId": null,
+      "candidateColor": "#64748b"
+    },
+    {
       "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
       "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
       "source": "France 24",
@@ -59,46 +99,6 @@
       "link": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
       "source": "France 24",
       "pubDate": "Thu, 17 Dec 2026 01:06:51 GMT",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella lanzó advertencia tras captura de 'Crosty', quinto señalado en atentado en su contra en Pasto: 'Se equivocaron'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-lanzo-advertencia-tras-captura-de-crosty-quinto-senalado-en-atentado-en-su-contra-en-pasto-se-equivocaron-3609882",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-16T19:09:13-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella confirma acuerdo arancelario con EE. UU.: flores, confecciones, esmeraldas entre los beneficiados",
-      "link": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-confirma-acuerdo-arancelario-con-ee-uu-flores-confecciones-esmeraldas-entre-los-beneficiados-3609903",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-16T18:14:43-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Las razones por las que la Fiscalía compulsó copias a la Corte Suprema en el caso de Iván Cepeda: la entidad respondió a los señalamientos del senador",
-      "link": "https://www.eltiempo.com/politica/congreso/las-razones-por-las-que-la-fiscalia-compulso-copias-a-la-corte-suprema-en-el-caso-de-ivan-cepeda-la-entidad-respondio-a-los-senalamientos-del-senador-3609902",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-16T18:07:22-05:00",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
-    },
-    {
-      "title": "Lista la resolución a Congreso del Pacto: será del 9 al 11 de abril de 2027",
-      "link": "https://www.lasillavacia.com/en-vivo/lista-la-resolucion-a-congreso-del-pacto-sera-del-9-al-11-de-abril-de-2027/",
-      "source": "La Silla Vacía",
-      "pubDate": "Wed, 16 Dec 2026 22:35:00 +0000",
-      "candidateId": "ivan_cepeda",
-      "candidateColor": "#E63946"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella envía fuerte mensaje a capturados por el fallido atentado en Pasto: 'Siete pisos bajo tierra en una cárcel'",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-envia-fuerte-mensaje-a-capturados-por-el-fallido-atentado-en-pasto-siete-pisos-bajo-tierra-en-una-carcel-3609832",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-16T14:13:44-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
