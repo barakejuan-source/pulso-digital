@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:27:57.004Z",
+  "updatedAt": "2026-12-18T04:37:58.105Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -47,10 +47,10 @@
   ],
   "articles": [
     {
-      "title": "Canciller Bruno Rodríguez recibe en La Habana al embajador cubano expulsado de Colombia",
-      "link": "https://www.infobae.com/cuba/2026/12/17/canciller-bruno-rodriguez-recibe-en-la-habana-al-embajador-cubano-expulsado-de-colombia/",
-      "source": "Infobae",
-      "pubDate": "Thu, 17 Dec 2026 22:55:10 +0000",
+      "title": "La nueva cárcel de Riohacha ya tiene a sus primeros internos: presidente Abelardo De La Espriella confirma traslado de 363 presos",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/eron-la-nueva-carcel-de-riohacha-ya-tiene-a-sus-primeros-internos-presidente-abelardo-de-la-espriella-confirma-traslado-de-363-presos-3610232",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-17T18:43:36-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
@@ -71,36 +71,12 @@
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella anuncia pago doble de Colombia Mayor antes de Navidad: 2,8 millones de adultos mayores recibirán el subsidio",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-pago-doble-de-colombia-mayor-antes-de-navidad-2-8-millones-de-adultos-mayores-recibiran-el-subsidio-3610052",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-17T14:23:44-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
       "title": "Iván Cepeda responde a carta del presidente Abelardo De La Espriella, en la que lo señala a él y a Petro de instigar atentado en su contra en Pasto",
       "link": "https://www.eltiempo.com/politica/partidos-politicos/ivan-cepeda-responde-a-carta-del-presidente-abelardo-de-la-espriella-en-la-que-lo-senala-a-el-y-a-petro-de-instigar-atentado-en-su-contra-en-pasto-3610110",
       "source": "El Tiempo",
       "pubDate": "2026-12-17T12:55:09-05:00",
       "candidateId": "ivan_cepeda",
       "candidateColor": "#E63946"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anuncia pago doble de Colombia Mayor para 2,8 millones de adultos mayores antes de Navidad",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-pago-doble-de-colombia-mayor-para-2-8-millones-de-adultos-mayores-antes-de-navidad-3610053",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-17T11:44:29-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
-    },
-    {
-      "title": "Presidente Abelardo De La Espriella anuncia que desarticularon cinco estructuras criminales en medio de ofensiva contra el narcotráfico en Colombia",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-ofensiva-contra-el-narcotrafico-en-colombia-cinco-estructuras-criminales-fueron-desarticuladas-3610036",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-17T10:09:10-05:00",
-      "candidateId": "abelardo_espriella",
-      "candidateColor": "#1D3557"
     }
   ]
 }
