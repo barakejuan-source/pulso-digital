@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:15:45.911Z",
+  "updatedAt": "2026-12-18T18:42:57.420Z",
   "trendsFresh": true,
   "candidates": [
     {
@@ -47,26 +47,34 @@
   ],
   "articles": [
     {
-      "title": "Avanza la ley de Rescate Económico de Abelardo de la Espriella en el Senado: qué se aprobó, qué se cayó y qué falta por votar en la Cámara",
-      "link": "https://www.infobae.com/colombia/2026/12/18/avanza-la-ley-de-rescate-economico-de-abelardo-de-la-espriella-en-el-senado-que-se-aprobo-que-se-cayo-y-que-falta-por-votar-en-la-camara/",
+      "title": "Crecimiento económico de Colombia en 2026 y 2027 sería menor al que se esperaba: la Cepal explicó el impacto que dejó el terremoto y El Niño",
+      "link": "https://www.infobae.com/colombia/2026/12/16/crecimiento-economico-de-colombia-en-2026-y-2027-seria-menor-al-que-se-esperaba-la-cepal-explico-el-impacto-que-dejo-el-terremoto-y-el-nino/",
       "source": "Infobae",
-      "pubDate": "Fri, 18 Dec 2026 12:06:41 +0000",
+      "pubDate": "Fri, 18 Dec 2026 18:16:03 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Facultades extraordinarias: qué les aprobó el Congreso a los últimos presidentes y cómo las usaron",
-      "link": "https://www.eltiempo.com/politica/congreso/facultades-extraordinarias-que-les-aprobo-el-congreso-a-los-ultimos-presidentes-y-como-las-usaron-3610281",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-18T06:39:25-05:00",
+      "title": "Abelardo de la Espriella volvió a usar la cabina de cristal de la campaña durante un evento en Magdalena y se refirió a su seguridad: “Van a necesitar mucho más que un dron para atajarme”",
+      "link": "https://www.infobae.com/colombia/2026/12/18/abelardo-de-la-espriella-volvio-a-usar-la-cabina-de-cristal-de-la-campana-durante-un-evento-en-magdalena-y-se-refirio-a-su-seguridad-van-a-necesitar-mucho-mas-que-un-dron-para-atajarme/",
+      "source": "Infobae",
+      "pubDate": "Fri, 18 Dec 2026 18:14:52 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "La nueva cárcel de Riohacha ya tiene a sus primeros internos: presidente Abelardo De La Espriella confirma traslado de 363 presos",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/eron-la-nueva-carcel-de-riohacha-ya-tiene-a-sus-primeros-internos-presidente-abelardo-de-la-espriella-confirma-traslado-de-363-presos-3610232",
+      "title": "Presidente Abelardo De La Espriella volvió a utilizar cápsula blindada tras atentado con dron en Pasto: así se dirigió al público en Magdalena",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-se-dirigio-al-publico-desde-una-capsula-blindada-en-magdalena-por-primera-vez-desde-que-asumio-el-cargo-3610389",
       "source": "El Tiempo",
-      "pubDate": "2026-12-18T00:28:19-05:00",
+      "pubDate": "2026-12-18T12:39:55-05:00",
+      "candidateId": "abelardo_espriella",
+      "candidateColor": "#1D3557"
+    },
+    {
+      "title": "Presidente Abelardo De La Espriella rechaza atentado con granada en barrio Las Cruces, en Bogotá: 'Esto es inaceptable'",
+      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-rechaza-atentado-con-granada-en-barrio-las-cruces-en-bogota-esto-es-inaceptable-3610317",
+      "source": "El Tiempo",
+      "pubDate": "2026-12-18T08:37:10-05:00",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
