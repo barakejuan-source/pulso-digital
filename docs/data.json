@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T11:41:59.508Z",
-  "trendsFresh": true,
+  "updatedAt": "2026-12-19T16:45:18.122Z",
+  "trendsFresh": false,
   "candidates": [
     {
       "id": "ivan_cepeda",
@@ -47,18 +47,18 @@
   ],
   "articles": [
     {
-      "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
-      "source": "France 24",
-      "pubDate": "Fri, 18 Dec 2026 23:55:14 GMT",
+      "title": "Gobierno ofrece $4.000 millones por alias Rodrigo Flecha, segundo cabecilla del Clan del Golfo  ",
+      "link": "https://www.infobae.com/colombia/2026/12/19/gobierno-ofrece-4000-millones-por-alias-rodrigo-flecha-segundo-cabecilla-del-clan-del-golfo/",
+      "source": "Infobae",
+      "pubDate": "Sat, 19 Dec 2026 16:10:14 +0000",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     },
     {
-      "title": "Presidente Abelardo De La Espriella volvió a utilizar cápsula blindada tras atentado con dron en Pasto: así se dirigió al público en Magdalena",
-      "link": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-se-dirigio-al-publico-desde-una-capsula-blindada-en-magdalena-por-primera-vez-desde-que-asumio-el-cargo-3610389",
-      "source": "El Tiempo",
-      "pubDate": "2026-12-18T15:31:21-05:00",
+      "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
+      "source": "France 24",
+      "pubDate": "Fri, 18 Dec 2026 23:55:14 GMT",
       "candidateId": "abelardo_espriella",
       "candidateColor": "#1D3557"
     }
